@@ -22,8 +22,8 @@
 		"publish": "npm run script -- publish"
 	},
 	"dependencies": {
-		"@riao/dbal": "^3.7.0",
-		"@riao/sqlite": "^3.4.0"
+		"@riao/dbal": "^4.0.0",
+		"@riao/sqlite": "^4.0.0"
 	},
 	"devDependencies": {
 		"@istanbuljs/nyc-config-typescript": "^1.0.2",
